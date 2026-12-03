@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AldPlayer — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.6; color: #1c1c1e; background: #f7f7fa; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { text-align: center; padding: 24px 0 8px; }
+  .icon { width: 96px; height: 96px; margin: 0 auto 16px; border-radius: 22px; background: linear-gradient(145deg, #0b3d91 0%, #0e6e8c 55%, #12a594 100%); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+  .icon svg { width: 44px; height: 44px; margin-left: 5px; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  .tagline { color: #555; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  h3 { font-size: 16px; margin: 20px 0 4px; }
+  p, li { font-size: 15px; }
+  ul { padding-left: 20px; }
+  a { color: #0b6bcb; }
+  .card { background: #fff; border-radius: 14px; padding: 6px 22px 18px; margin-top: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  footer { text-align: center; color: #888; font-size: 13px; margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #111114; color: #f2f2f7; }
+    .card { background: #1c1c1e; }
+    .tagline { color: #aaa; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M7 4.8v14.4c0 .9 1 1.5 1.8 1L20 13a1.2 1.2 0 0 0 0-2L8.8 3.9C8 3.4 7 4 7 4.8Z" fill="#fff"/></svg>
+    </div>
+    <h1>AldPlayer</h1>
+    <p class="tagline">A clean, personal media player for the videos you already have.</p>
+  </header>
+
+  <div class="card">
+    <h2>Support</h2>
+    <p>AldPlayer plays video files you import from the Files app, and streams from web links you paste in. No account is needed, and nothing you watch ever leaves your device. If you run into a problem or have a question, email us:</p>
+    <p><strong>Contact:</strong> <a href="mailto:andrewxcli@gmail.com">andrewxcli@gmail.com</a></p>
+    <p>We read every message and usually reply within a couple of days.</p>
+  </div>
+
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>How do I import a video file?</h3>
+    <p>Tap the <strong>+</strong> button in the library and choose <strong>Import File</strong>, then pick a video from the Files app. The file is copied into AldPlayer's own library on your device, so you can delete the original from Files afterwards if you like.</p>
+
+    <h3>How do I play a video from a link?</h3>
+    <p>Tap the link button in the library and choose <strong>Add URL</strong>, then paste a direct link to an MP4, MOV or HLS (.m3u8) stream. The video streams over the network — it is not downloaded to your device.</p>
+
+    <h3>How do I add subtitles?</h3>
+    <p>While a video is playing, use the subtitle button on the player screen and select an <strong>.srt</strong> subtitle file from the Files app. Subtitles are stored with that video in your library and shown in sync on screen.</p>
+
+    <h3>Which formats are supported?</h3>
+    <p>AldPlayer uses iOS's native playback engine, so it supports the formats iOS plays natively — including <strong>MP4, MOV and HLS streams</strong>. Formats such as MKV or AVI are not supported in this version.</p>
+
+    <h3>Do I need an account?</h3>
+    <p>No. There is no sign-up, no account and no sign-in. Your library, playback positions and history are stored only on your device.</p>
+
+    <h3>Does AldPlayer collect any data?</h3>
+    <p>No. AldPlayer does not collect, transmit or share any personal data, and contains no tracking, analytics or advertising. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+    <h3>A video stopped where I left it — can I resume?</h3>
+    <p>Yes. AldPlayer remembers the playback position of every video in your library, so you can pick up right where you left off.</p>
+  </div>
+
+  <div class="card" lang="zh-Hans">
+    <h2>中文支持</h2>
+    <p>AldPlayer 是一个干净利落的个人视频播放器：可以从"文件"App 导入视频，也可以粘贴 MP4、MOV 或 HLS 链接在线播放；每个视频都记住播放进度；播放时可加载 .srt 字幕文件。无需注册账号，媒体库与观看历史只保存在你的设备上，不收集任何数据。</p>
+    <p>使用中遇到问题，请发邮件联系：<a href="mailto:andrewxcli@gmail.com">andrewxcli@gmail.com</a>。隐私政策见 <a href="privacy.html">Privacy Policy</a>。</p>
+  </div>
+
+  <footer>
+    <p>AldPlayer · <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</div>
+</body>
+</html>
